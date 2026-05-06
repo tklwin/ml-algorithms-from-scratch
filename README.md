@@ -26,8 +26,8 @@ Each algorithm folder follows the same flat structure:
 <algorithm>/
 ├── notebook.ipynb      — source code (Google Colab)
 ├── dataset.csv         — dataset used
-├── explanation.md      — step-by-step written explanation with formulas and figures
-├── explanation.pdf     — PDF version of the explanation
+├── explanation.md      — step-by-step re-written explanation with formulas and figures
+├── explanation.pdf     — original PDF version of the explanation
 └── image*.png          — output figures referenced in explanation.md
 ```
 
